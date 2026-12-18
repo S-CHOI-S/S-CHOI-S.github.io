@@ -1,0 +1,14 @@
+// Research / Projects tab content.
+//
+// These two rules were duplicated verbatim in an inline <style> block at the
+// top of every entry in the collection rendered by _layouts/researches.html.
+.page-researches {
+  .year-title {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .section-title {
+    margin-top: 16px;
+  }
+}

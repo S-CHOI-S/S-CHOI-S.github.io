@@ -1,0 +1,54 @@
+---
+layout: default
+bodyClass: "page-journey"
+---
+
+<div class="container pb-6 pt-6 pt-md-10 pb-md-10">
+  <div class="row justify-content-start">
+    <div class="col-12 col-md-8">
+      <div class="journey journey-single">
+        <h1 class="title">{{ page.title }}</h1>
+        <div class="content">{{ content }}</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row justify-content-start">
+    <div class="col-12 col-md-10">
+      <div class="row">
+
+        {% for entry in site.data.journey %}
+        <div class="col-12 col-lg-6 mb-4">
+          <div class="journey-card">
+            <a class="journey-thumb" href="{{ entry.url }}">
+              <img src="{{ entry.image }}" alt="{{ entry.title }}" loading="lazy" />
+            </a>
+            <div class="journey-body">
+              <h2 class="journey-card-title">
+                <a href="{{ entry.url }}">{{ entry.title }}</a>
+              </h2>
+              <p class="journey-card-text">{{ entry.text }}</p>
+              {% if entry.note %}
+              <p class="journey-card-note">
+                <a href="{{ entry.note_url }}">{{ entry.note }}</a>
+              </p>
+              {% endif %}
+              {% if entry.notes %}
+              <p class="journey-card-note">
+                {% for n in entry.notes %}{% unless forloop.first %} · {% endunless %}<a href="{{ n.url }}">{{ n.text }}</a>{% endfor %}
+              </p>
+              {% endif %}
+            </div>
+            <div class="journey-footer">
+              <span class="journey-date">{{ entry.date }}</span>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+
+      </div>
+    </div>
+  </div>
+</div>

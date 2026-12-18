@@ -1,6 +1,6 @@
 ---
 title: Journey
-layout: post
+layout: journey
 description: Journey
 permalink: "/journey/"
 ---
