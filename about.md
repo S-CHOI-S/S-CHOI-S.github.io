@@ -85,6 +85,8 @@ bodyClass: page-about
 - ROS Mirobot for Path Planning, Jan 2022 ~ June 2022
 
 # Awarded
+- KAPEX: Backlash-Aware Denoising World Model Learning for 4-Bar Closed-Chain Humanoid Locomotion, KIST AIR Best Technology Award, 2026
+- Building Locomotion Learning and Controllers for KAPEX, KIST AIR Excellent Researcher Award, 2026
 - RL-based Robust Walking Control for Human-like Humanoid Robots to Overcome Unstructured Environments, KIST AIR Best Paper Award, 2024
 - Development of Aerial Manipulator System for Object Manipulation, ST LINC 3.0 Fair, 2024
 - Development of Aerial Manipulator System for Object Manipulation, Capstone Design Best Graduation Project Award, Seoul National University of Science and Technology, 2023
