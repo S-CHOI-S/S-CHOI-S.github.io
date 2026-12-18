@@ -71,6 +71,8 @@ bodyClass: page-about
 - p-HRI (physical Human-Robot Interaction)
 
 # Publications
+- **S. Choi**\*, M. Kim\*, S. Seo, J. Choi, D. Kim, and Y. Lee, "Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints," IEEE-RAS Humanoids 2026 Workshop on Multimodal Data for Humanoid Whole-Body Control and Manipulation, arXiv:2611.18003, 2026. (\*Equal contribution)
+- Y. Seo, **S. Choi**, E. Im, M. T. Lim, and Y. Lee, "RGB: RL Guided Whole-Body MPPI for Humanoid Control," arXiv preprint arXiv:2606.25123, 2026.
 - T. Jeong, Y. Chai, **S. Choi**, J. Bak, C. Kim, J. Yoon, Y. Lee, K. Lee, J. Kim, and S. Choi, "CoRe: A Hybrid Approach of Contact-aware Optimization and Learning for Humanoid Robot Motions", 2025 IEEE-RAS International Conference on Humanoid Robots (Humanoids).
 - Y. Kim, **S. Choi**, B. You, K. Jang, and Y. Lee, “Subspace-wise hybrid RL for articulated object manipulation,” arXiv preprint arXiv:2412.08522, 2024.
 - **최솔**, 서세욱, 정상혁, and 이승제, "Manipulator System Based on Compliance Control For Object Manipulation," in 제어로봇시스템학회 국내학술대회 논문집, 2023, pp. 587-588. <span style="color:red">[Best Undergraduate Paper Award-Winner]</span>
